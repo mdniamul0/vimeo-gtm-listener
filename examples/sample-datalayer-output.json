@@ -1,0 +1,11 @@
+{
+  "event": "vimeo_video",
+  "video_status": "progress",
+  "video_provider": "Vimeo",
+  "video_title": "Product Demo",
+  "video_url": "https://vimeo.com/123456789",
+  "video_duration": 120,
+  "video_current_time": 60,
+  "video_percent": 50,
+  "page_path": "/demo/"
+}
